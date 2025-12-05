@@ -1,0 +1,21 @@
+FROM mcr.microsoft.com/dotnet/sdk:8.0
+
+WORKDIR /src
+
+# Copy csproj and restore as distinct layers
+COPY PluralHealth.sln ./
+COPY src/PluralHealth.Domain/PluralHealth.Domain.csproj src/PluralHealth.Domain/
+COPY src/PluralHealth.Application/PluralHealth.Application.csproj src/PluralHealth.Application/
+COPY src/PluralHealth.Infrastructure/PluralHealth.Infrastructure.csproj src/PluralHealth.Infrastructure/
+COPY src/PluralHealth.API/PluralHealth.API.csproj src/PluralHealth.API/
+
+RUN dotnet restore
+
+# Copy everything else
+COPY . .
+
+WORKDIR /src/src/PluralHealth.API
+
+EXPOSE 8080
+
+CMD ["dotnet", "watch", "run", "--urls", "http://0.0.0.0:8080"]

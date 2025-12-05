@@ -1,0 +1,11 @@
+/src/src/PluralHealth.Domain/bin/Debug/net8.0/PluralHealth.Domain.deps.json
+/src/src/PluralHealth.Domain/bin/Debug/net8.0/PluralHealth.Domain.dll
+/src/src/PluralHealth.Domain/bin/Debug/net8.0/PluralHealth.Domain.pdb
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/PluralHealth.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/PluralHealth.Domain.AssemblyInfoInputs.cache
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/PluralHealth.Domain.AssemblyInfo.cs
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/PluralHealth.Domain.csproj.CoreCompileInputs.cache
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/PluralHealth.Domain.dll
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/refint/PluralHealth.Domain.dll
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/PluralHealth.Domain.pdb
+/src/src/PluralHealth.Domain/obj/Debug/net8.0/ref/PluralHealth.Domain.dll

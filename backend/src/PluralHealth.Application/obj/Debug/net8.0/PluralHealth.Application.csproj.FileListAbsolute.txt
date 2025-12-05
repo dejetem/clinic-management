@@ -1,0 +1,15 @@
+/src/src/PluralHealth.Application/bin/Debug/net8.0/PluralHealth.Application.deps.json
+/src/src/PluralHealth.Application/bin/Debug/net8.0/PluralHealth.Application.dll
+/src/src/PluralHealth.Application/bin/Debug/net8.0/PluralHealth.Application.pdb
+/src/src/PluralHealth.Application/bin/Debug/net8.0/PluralHealth.Domain.dll
+/src/src/PluralHealth.Application/bin/Debug/net8.0/PluralHealth.Domain.pdb
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.csproj.AssemblyReference.cache
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.GeneratedMSBuildEditorConfig.editorconfig
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.AssemblyInfoInputs.cache
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.AssemblyInfo.cs
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.csproj.CoreCompileInputs.cache
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHe.52247324.Up2Date
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.dll
+/src/src/PluralHealth.Application/obj/Debug/net8.0/refint/PluralHealth.Application.dll
+/src/src/PluralHealth.Application/obj/Debug/net8.0/PluralHealth.Application.pdb
+/src/src/PluralHealth.Application/obj/Debug/net8.0/ref/PluralHealth.Application.dll
